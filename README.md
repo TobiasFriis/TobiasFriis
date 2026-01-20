@@ -10,7 +10,7 @@ I am a third-year Bachelor's student in Information Technology with an interest 
 - Tools: Git, GitHub, Docker, Linux
 
 ### 📌 Projects
-This profile contains coursework, university projects, and personal projects used for learning and experimentation.
+This profile contains personal projects used for learning and experimentation.
 
 ### 🎯 Current focus
 - Improving full-stack development skills  
