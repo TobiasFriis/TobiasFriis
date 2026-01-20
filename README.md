@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi 👋
 
-<!--
-**TobiasFriis/TobiasFriis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a third-year Bachelor's student in Information Technology with an interest in software development and practical problem solving.
 
-Here are some ideas to get you started:
+### 🔧 Technologies
+- Programming: Java, Python, JavaScript, C#, Kotlin
+- Web: HTML, CSS, React
+- Backend: Node.js, REST APIs, SpringBoot, .NET
+- Databases: MySQL, PostgreSQL
+- Tools: Git, GitHub, Docker, Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Projects
+This profile contains coursework, university projects, and personal projects used for learning and experimentation.
+
+### 🎯 Current focus
+- Improving full-stack development skills  
+- Writing clean and maintainable code  
+- Learning more about system design
